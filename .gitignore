@@ -37,6 +37,7 @@ backend/.env*
 backend/.venv/
 backend/__pycache__/
 backend/*.pyc
+backend/config.py
 
 # Frontend ignores
 frontend/node_modules/
